@@ -2,11 +2,11 @@ import {
   LayoutDashboard,
   BookOpen,
   Users,
-  BookCopy,
   RotateCcw,
   Settings,
   Library,
   X,
+  Book,
 } from "lucide-react";
 
 import { NavLink } from "react-router-dom";
@@ -21,7 +21,7 @@ const Sidebar = ({ isOpen, onClose }: ISidebarProps) => {
     { name: "Dashboard", path: "/", icon: LayoutDashboard },
     { name: "Books", path: "/books", icon: BookOpen },
     { name: "Members", path: "/members", icon: Users },
-    { name: "Issue Books", path: "/issue-books", icon: BookCopy },
+    { name: "Issue Books", path: "/issue-books", icon: Book },
     { name: "Returns", path: "/returns", icon: RotateCcw },
   ];
 
